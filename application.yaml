@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/narayana6/helm-expense.git
+    repoURL: https://github.com/narayana6/helm-argocd.git
     targetRevision: main
     path: .
     helm:
