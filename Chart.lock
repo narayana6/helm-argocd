@@ -1,0 +1,12 @@
+dependencies:
+- name: mysql
+  repository: file://mysql
+  version: 0.0.1
+- name: backend
+  repository: file://backend
+  version: 0.0.1
+- name: frontend
+  repository: file://frontend
+  version: 0.0.1
+digest: sha256:ec14c348d408a53b67a0f9a12dc0aeb44c42a82e9e00b3dd2f075ac1b17a8ee8
+generated: "2026-12-19T09:47:29.273957206Z"
