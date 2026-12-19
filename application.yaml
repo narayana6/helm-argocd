@@ -10,6 +10,8 @@ spec:
     repoURL: https://github.com/narayana6/helm-expense.git
     targetRevision: main
     path: .
+    helm:
+      releaseName: expense
 
   destination:
     server: https://kubernetes.default.svc
